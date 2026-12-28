@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b4f3f">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="SV Chits">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<title>SV Chits</title>
+<style>
+html,body{margin:0;height:100%;background:#0b4f3f}
+iframe{position:fixed;inset:0;width:100%;height:100%;border:0;background:#fff}
+</style></head><body>
+<!-- Paste your Apps Script web app URL (the one ending in /exec) between the quotes. -->
+<iframe id="app" title="SV Chits" allow="clipboard-write; fullscreen"></iframe>
+<script>
+var APP_URL = 'https://script.google.com/macros/s/AKfycbxNFgRURbG7ItqqrhXwAI9oGYIjPjMWpQpBoX0cJ4y1Nk9oJMrXxTkYYcivGkGaZ2nu/exec';
+document.getElementById('app').src = APP_URL;
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function () {});
+</script>
+</body></html>
